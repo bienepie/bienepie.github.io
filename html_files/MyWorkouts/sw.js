@@ -1,5 +1,5 @@
 // App assets only. Workout/account data stays in the existing account-scoped stores.
-const BUILD='5db75910356c7624';
+const BUILD='74c99696a7ecf75a';
 const base=new URL('./',self.location.href);
 const CACHE_PREFIX='myworkouts-assets-'+encodeURIComponent(base.pathname)+'-';
 const CACHE=CACHE_PREFIX+BUILD;
